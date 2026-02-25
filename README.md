@@ -29,9 +29,13 @@
 
 #### 24-25秋冬
 (1)用Python编程进行图像数据分析如分类、聚类、检索、检测等。
+
 (2)数据来源可以从已有的图像数据集中选取，也可以自行获取，不限于此
+
 例如: [旷视商品RPC:A Large-Scale Retail Product Checkout Dataset](https://rpc-dataset.github.io/)、[阿里达摩院商品数据](https://github.com/misads/AliProductshttps://tianchi.aliyun.com/competition/entrance/231780/information)
+
 (3)请注明作业的参考文献和个人分工
+
 (4)期末最后一节课用PPT报告，期末发到学在浙大上，文件名:名字-题目*.ppt
 
 ### 附录B：课程目录
