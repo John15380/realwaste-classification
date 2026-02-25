@@ -3,7 +3,7 @@
 ### 选题：垃圾图像分类
 - 数据集来源：[kaggle：RealWaste Image Classification](https://www.kaggle.com/datasets/joebeachcapital/realwaste)
 - 选用的深度学习模型：ResNet50
-- 工具：Pytorch
+- 工具：Pytorch([`torchvision.models.resnet50`](https://docs.pytorch.org/vision/main/models/generated/torchvision.models.resnet50.html))
 - 组员分工：传统机器学习/**深度学习**/大模型增强
 #### 实验内容
 1. 数据预处理：图像增强、归一化等
